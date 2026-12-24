@@ -90,6 +90,4 @@ Aprendi a usar IA com mais método, delimitar instruções, testar respostas e r
 
 ## Documentação complementar
 
-[📄 Acessar relatório completo em PDF](Relatorio_DIO_Agent_na_Pratica%20%282%29.pdf)
-
-Para manter o link funcional, coloque o PDF na pasta `docs/` do repositório e este README na raiz. Preserve os arquivos originais do DIO Agent. A publicação e a aceitação da adaptação pela DIO ainda precisam ser confirmadas.
+[📄 Acessar relatório completo em PDF](https://github.com/lucasgvieira23/dio-agent-na-pratica/blob/main/Relatorio_DIO_Agent_na_Pratica%20%282%29.pdf)
